@@ -1,0 +1,12 @@
+:root { --ink:#1d2a3a; --muted:#5b6b7f; --accent:#2F6DB5; --card:#f5f7fb; --line:#dfe5ee; }
+.block-container { padding-top: 2rem; max-width: 1200px; }
+h1, h2, h3 { color: var(--ink); letter-spacing: -0.01em; }
+.hero { background: linear-gradient(120deg,#1d2a3a 0%,#2F6DB5 100%); color:#fff; padding:1.6rem 1.8rem; border-radius:14px; margin-bottom:1.2rem; }
+.hero h1 { color:#fff; margin:0 0 .3rem 0; font-size:1.9rem; }
+.hero p { margin:0; opacity:.9; }
+.tag { display:inline-block; padding:.12rem .6rem; border-radius:999px; font-size:.78rem; font-weight:600; margin-right:.4rem; }
+.tag-obs { background:#e3f1ec; color:#1f7a63; } .tag-est { background:#e8eefb; color:#2F6DB5; }
+.tag-sim { background:#fdeedb; color:#a8620d; } .tag-hyp { background:#f4e4e6; color:#9b2f3b; }
+.howto { background: var(--card); border-left: 4px solid var(--accent); padding:.7rem 1rem; border-radius:6px; color:var(--ink); margin:.4rem 0 1rem 0; }
+.note { color: var(--muted); font-size:.88rem; }
+div[data-testid="stMetric"] { background: var(--card); border:1px solid var(--line); border-radius:10px; padding:.6rem .9rem; }

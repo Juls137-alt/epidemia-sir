@@ -1,0 +1,7 @@
+streamlit>=1.35
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+plotly>=5.20
+pytest>=8.0
+kaleido>=1.0   # solo para make_figures.py (exportar PNG)
